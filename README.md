@@ -1,5 +1,8 @@
 ## APEX x402 — Owned Consumer Apps, Open-Source Proxy SDK & 495+ Sub-Cent x402 APIs (`$0.001–$0.05`)
 
+[![Listed on PayAPI Market](https://payapi.market/badge/omega-universal-cross-chain-card-to-x402-gateway.svg)](https://payapi.market/api/omega-universal-cross-chain-card-to-x402-gateway)
+[![APEX on x402-list](https://x402-list.com/badge/apex-on-x1.svg)](https://x402-list.com/services/apex-on-x1?utm_source=badge&utm_medium=readme)
+
 **495 live pay-per-call x402 endpoints · 467 native `@x402/mcp` tools · 50,707 external Bazaar APIs via [Omega Gateway](https://apexfaucet.xyz/omega/)** — pay per call from **`$0.001`** in USDC (Base, Solana, Arc), `USD1`/`U` (BNB Chain), or XNT (X1), start with zero crypto using a **free `$0.05` (50-call) trial** or **`$1+` Card Pass** at **[apexfaucet.xyz/pass/](https://apexfaucet.xyz/pass/)**, or unlock a 1-signature **`$0.10` Starter Pass (`$0.12` credit)** at `/api/x402/api-pass-starter`.
 
 ---
