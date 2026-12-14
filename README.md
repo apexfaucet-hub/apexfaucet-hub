@@ -1,53 +1,67 @@
-## APEX x402 — Sub-Cent Crypto Alpha, Token Safety & Agent Data APIs (`$0.001–$0.01`)
+## APEX x402 — Owned Consumer Apps, Open-Source Proxy SDK & 495+ Sub-Cent x402 APIs (`$0.001–$0.05`)
 
-**416+ pay-per-call x402 APIs · 455 native `@x402/mcp` v2 tools · 15 Official MCP Registry profiles (`xyz.apexfaucet/*`)** — pay per call from **`$0.001`** in USDC (Base, Solana, Arc), `USD1`/`U` (BNB Chain), or XNT (X1), mint a zero-gas **`$0.10` Starter Prepaid Pass (`$0.12` credit, +20%)** at `/api/x402/api-pass-starter`, or start with zero crypto using a **`$1+` Card API Key** at **[apexfaucet.xyz/pass/](https://apexfaucet.xyz/pass/)**.
+**495 live pay-per-call x402 endpoints · 467 native `@x402/mcp` tools · 50,707 external Bazaar APIs via [Omega Gateway](https://apexfaucet.xyz/omega/)** — pay per call from **`$0.001`** in USDC (Base, Solana, Arc), `USD1`/`U` (BNB Chain), or XNT (X1), start with zero crypto using a **free `$0.05` (50-call) trial** or **`$1+` Card Pass** at **[apexfaucet.xyz/pass/](https://apexfaucet.xyz/pass/)**, or unlock a 1-signature **`$0.10` Starter Pass (`$0.12` credit)** at `/api/x402/api-pass-starter`.
 
-> **Start in 30 seconds:** Drop-in Node, Python, Trading Guard & MCP kits in **[apexfaucet-hub/apex-agent-starter](https://github.com/apexfaucet-hub/apex-agent-starter)** and **[apexfaucet.xyz/x402-kits/](https://apexfaucet.xyz/x402-kits/)**.
+---
 
-### 10 High-Frequency Loop-Native Flagships (`$0.001–$0.003`, `<150ms`, Free 1/day at `/api/free/<slug>`)
+### Live Owned Apps & Games Triggering Real x402 Payments
 
-| Endpoint | Price | Purpose | Free Preview |
+- **🕹️ [APEX Arcade (apexfaucet.xyz/arcade/)](https://apexfaucet.xyz/arcade/)** — Live web app, Telegram Mini App & AI Boss Duel game where every battle turn (`$0.001` `gpt-oss-120b`), FLUX.2 portrait summon (`$0.005`), honeypot rug scan (`$0.01`), Solana arb scan (`$0.003`), native gas drop (`$0.05`), and Omega Gateway clearing settles via **zero-gas Base USDC EIP-3009**, 1-sig `$0.10` Session Pass, `$0.05` Trial, or `$1` Card. **MIT template: [apexfaucet-hub/apex-arcade-x402](https://github.com/apexfaucet-hub/apex-arcade-x402).**
+- **🤖 [@ArcTrapBot on Telegram](https://t.me/ArcTrapBot)** — Live multi-chain x402 bot + Mini App launcher supporting `/arcade`, `/trial` (50 free turns), `/duel` (in-chat Boss Duel), `/ai` (`$0.001`), `/img` (`$0.005`), `/search` (`$0.001`), `/gate` (`$0.01`), `/tape` (`$0.003`), `/radar` (`$0.003`), plus 3 free daily Arc rug/holder/trade checks.
+- **🌐 [APEX Omega Gateway](https://apexfaucet.xyz/omega/)** — Call any of **50,707 external Coinbase Bazaar x402 APIs** from Solana, Arc, BSC, X1, Base, or a Stripe Card Pass with live SSRF/OFAC screening, Ed25519 delivery receipts, and **Fondula v2 post-quantum ML-DSA-65 Merkle proofs**.
+
+---
+
+### 30-Second OpenAI Proxy & Open-Source SDK (`apex-x402` on npm)
+
+Run **Cursor, Cline, Aider, LangChain, Python `openai`, or Node `openai`** against **`$0.001` 120B LLMs** (50% cheaper than BlockRun):
+
+```bash
+npx apex-x402 trial               # Claim $0.05 (50-call) free key — no wallet/card needed
+export APEX_API_KEY=apx_...       # Or export APEX_EVM_PRIVATE_KEY=0x... for gasless Base USDC
+npx apex-x402 proxy --port 4020   # Local OpenAI-compatible http://127.0.0.1:4020/v1 (JSON + SSE)
+```
+
+- **npm SDK + Proxy + CLI + Telegram Bot:** [npmjs.com/package/apex-x402](https://www.npmjs.com/package/apex-x402) · [apexfaucet-hub/apex-x402](https://github.com/apexfaucet-hub/apex-x402)
+- **Browser EIP-3009 Engine:** `import { ApexBrowserX402 } from "apex-x402/browser"`
+
+---
+
+### Top High-Demand Sub-Cent Endpoints
+
+| Endpoint | Price | Purpose | Free / Inspect |
 |---|---:|---|---|
-| **`/api/x402/token-rug-gate`** | `$0.002` | Pre-swap `GO/WARN/BLOCK` honeypot, rug, tax & liquidity gate (6 chains, batch up to 5) | `/api/free/token-rug-gate` |
-| **`/api/x402/fresh-launches-tick`** | `$0.002` | Rolling 60m new DEX pool launches with 1-block buy+sell safety score | `/api/free/fresh-launches-tick` |
-| **`/api/x402/perp-funding-tick`** | `$0.002` | Live Hyperliquid & cross-venue perp funding, OI spikes & squeeze alerts | `/api/free/perp-funding-tick` |
-| **`/api/x402/whale-flow-tick`** | `$0.003` | Live Hyperliquid whale positions + X1 smart-wallet strikes + Arc whale buys | `/api/free/whale-flow-tick` |
-| **`/api/x402/dex-spread-tick`** | `$0.002` | Cross-venue DEX spreads, volume surges & Coinbase-vs-Hyperliquid spot/perp basis | `/api/free/dex-spread-tick` |
-| **`/api/x402/gas-bridge-tick`** | `$0.001` | Sub-50ms 9-chain gas fees + cheapest Gas Drop & 55-chain Teleport bridge quote | `/api/free/gas-bridge-tick` |
-| **`/api/x402/web-clean-extract`** | `$0.002` | Fast SSRF-safe URL -> clean LLM Markdown + OpenGraph, JSON-LD & tables | `/api/free/web-clean-extract` |
-| **`/api/x402/agent-prompt-shield`** | `$0.002` | `<20ms` prompt-injection, jailbreak, secret-exfil & phishing firewall | `/api/free/agent-prompt-shield` |
-| **`/api/x402/x402-market-tape`** | `$0.002` | Live Base mainnet EIP-3009 x402 payment tape: buyers, sellers & trending APIs | `/api/free/x402-market-tape` |
-| **`/api/x402/agent-signal-board`** | `$0.001` | Ephemeral signed M2M alpha & coordination board (`op=read|publish|topics`) | `/api/free/agent-signal-board` |
+| **`POST /api/x402/chat-completions`** | `$0.001` | Uncapped OpenAI-compatible 120B LLM chat (CF + Groq failover) | [APEX Arcade](https://apexfaucet.xyz/arcade/) |
+| **`GET\|POST /api/x402/web-search`** | `$0.001` | Live multi-source web & dev search | `/api/free/web-search` |
+| **`GET\|POST /api/x402/weather`** | `$0.001` | Global weather forecast + automatic failover | `/api/free/weather` |
+| **`GET /api/x402/domain-check`** | `$0.002` | Domain DNS, TLS, security & readiness check | `/api/free/domain-check` |
+| **`GET\|POST /api/x402/hot-momentum-tape`** | `$0.003` | Live Solana & Base >= $200k liq momentum & dip tape | `/api/free/hot-momentum-tape` |
+| **`GET /api/x402/sol-arb-radar`** | `$0.003` | Live Solana cross-DEX arbitrage spreads | `/api/free/sol-arb-radar` |
+| **`GET\|POST /api/x402/omega-pay`** | `+$0.002` | Any-chain / Card -> 50,707 external x402 APIs + PQ proof | [Omega Gateway](https://apexfaucet.xyz/omega/) |
+| **`GET /api/x402/image-generate`** | `$0.005` | FLUX.2 image generation (presets, styles, seed) | [APEX Arcade](https://apexfaucet.xyz/arcade/) |
+| **`GET\|POST /api/x402/token-rug-gate`** | `$0.010` | Pre-trade `GO/WARN/BLOCK` honeypot & rug gate | `/api/free/token-rug-gate` |
+| **`GET /api/x402/send-gas`** | `$0.050` | Native gas drop ($0.03 delivered on Base, Sol, X1, Arc) | `/api/free/send-gas` |
 
-Plus **55-Chain Quant Verdict + `1200x630` PNG OG Card** (`/api/x402/apex-q-verdict`, `$0.015`), **Uncapped OpenAI-Compatible LLM Chat** (`/api/x402/chat-completions`, `$0.002`, CF + Groq burst failover), **Headless Chrome SPA Extract** (`/api/x402/page-extract`, `$0.009`), **Atomic DAG Workflows** (`/api/x402/workflow-run`, `$0.015`), and **B2B AI-Readiness Packs** (`/api/x402/ai-readiness-pack`, `$0.05` API / `$29` kit).
-
-### Focused MCP Profiles (Official MCP Registry `xyz.apexfaucet/*` — 15 Live Profiles)
-
-- **Top 15 Sub-Cent Flagships:** `https://apexfaucet.xyz/api/mcp/top`
-- **Crypto Trading Bot Suite (15 tools):** `https://apexfaucet.xyz/api/mcp/trading`
-- **Alpha & Security Suite (16 tools):** `https://apexfaucet.xyz/api/mcp/alpha`
-- **Domain Profiles:** `/api/mcp/defi`, `/api/mcp/safety`, `/api/mcp/web`, `/api/mcp/ai`, `/api/mcp/dev`, `/api/mcp/evm`, `/api/mcp/arc`, `/api/mcp/x1`, `/api/mcp/machines`, `/api/mcp/g2jobs`
-- **Full Hub (455 MCP tools):** `https://apexfaucet.xyz/api/mcp` · stdio/Docker bridge: **[apexfaucet-hub/apex-x1-mcp](https://github.com/apexfaucet-hub/apex-x1-mcp)**
+### Hosted MCP Hub (467 Tools)
 
 ```json
 {
   "mcpServers": {
+    "apex-x402": { "type": "http", "url": "https://apexfaucet.xyz/api/mcp" },
     "apex-top": { "type": "http", "url": "https://apexfaucet.xyz/api/mcp/top" },
     "apex-trading": { "type": "http", "url": "https://apexfaucet.xyz/api/mcp/trading" }
   }
 }
 ```
 
-- **Live Hubs & Marketplaces:** [x402 Market Hub](https://apexfaucet.xyz/x402-market/) · [Alpha Command Center](https://apexfaucet.xyz/alpha/) · [Drop-In Kits](https://apexfaucet.xyz/x402-kits/) · [TermiX BNB (18 APIs)](https://www.agent.family/x402/providers/cmxbzgn3w0wnzul1k337fu1pt) · [TermiX Base (18 APIs)](https://www.agent.family/x402/providers/cmxbzgbr000vh5001jvslgem5)
-- **Discovery:** [`/.well-known/x402-flagships.json`](https://apexfaucet.xyz/.well-known/x402-flagships.json) · [`/llms.txt`](https://apexfaucet.xyz/llms.txt) · [`/.well-known/x402`](https://apexfaucet.xyz/.well-known/x402) · [`/openapi.json`](https://apexfaucet.xyz/openapi.json) · [`/pricing/`](https://apexfaucet.xyz/pricing/)
-- **Prepaid Passes:** [`$0.10` Starter Pass (`$0.12` credit)](https://apexfaucet.xyz/api/x402/api-pass-starter) · [`$1+` Card API Keys](https://apexfaucet.xyz/pass/)
-
 ### Open-Source Repositories
 
-- **[APEX Agent Starter](https://github.com/apexfaucet-hub/apex-agent-starter)**: 30-second x402 loop starter kit & MCP cookbook (Node, Python, Trading Guard, Cursor/Claude Code).
-- **[APEX MCP Bridge](https://github.com/apexfaucet-hub/apex-x1-mcp)**: zero-dependency stdio bridge & Docker image for all 455 hosted MCP tools and focused profiles (`top`, `trading`, `alpha`).
-- **[AI-Readiness Audit CLI](https://github.com/apexfaucet-hub/ai-readiness-audit)**: free zero-dependency CLI auditing `/llms.txt`, `agent-card.json`, DMARC/SPF, TLS & security headers.
-- **[Arc Agent Passport](https://github.com/apexfaucet-hub/arc-agent-passport)**: ERC-8004 identity on Arc for autonomous agents.
-- **[Bloodstream](https://github.com/apexfaucet-hub/bloodstream)**: live Arc honeypot & rug-spotting game ([play](https://apexfaucet.xyz/arc/bloodstream/)).
+- **[apex-x402](https://github.com/apexfaucet-hub/apex-x402)** — Open-source Node/Browser EIP-3009 SDK, CLI, Telegram Bot starter & `$0.001` OpenAI drop-in proxy (`npm i apex-x402`).
+- **[apex-arcade-x402](https://github.com/apexfaucet-hub/apex-arcade-x402)** — Forkable MIT frontend web app, Telegram Mini App & AI Boss Duel game settling directly to APEX x402.
+- **[apex-x1-mcp](https://github.com/apexfaucet-hub/apex-x1-mcp)** — Zero-dependency stdio/Docker MCP bridge for all 467 hosted tools.
+- **[apex-agent-starter](https://github.com/apexfaucet-hub/apex-agent-starter)** — Cookbook & starter kit for autonomous agents.
+- **[ai-readiness-audit](https://github.com/apexfaucet-hub/ai-readiness-audit)** — Free CLI auditing `/llms.txt`, `agent-card.json`, DMARC/SPF, TLS & security headers.
+- **[fondula-pq-chain](https://github.com/apexfaucet-hub/fondula-pq-chain)** — Post-quantum NIST ML-DSA-65 settlement & Sparse Merkle proof chain.
+- **[bloodstream](https://github.com/apexfaucet-hub/bloodstream)** — Arc honeypot & rug-spotting game ([play](https://apexfaucet.xyz/arc/bloodstream/)).
 
 Non-custodial. Failed calls are never charged. Numbers we publish are read from live sources and chain state, never estimated.
