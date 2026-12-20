@@ -53,10 +53,10 @@ Send `X-APEX-PASS: apx_...` on any of **492 endpoints** or **484 MCP tools**.
 | **`GET /api/x402/gas-drop`** | `$0.150` | 8-chain instant native gas drop | `/api/free/gas-drop` |
 | **`GET /api/x402/send-gas`** | `$0.050` | 4-chain micro native gas refuel | `/api/free/send-gas` |
 | **`GET\|POST /api/x402/apex-q-verdict`** | `$0.015` | Token verdict, rug check, 1-block exit sim & OG card | `/api/free/apex-q-verdict` |
-| **`GET /api/x402/solana-token-report`** | `$0.015` | Deep Solana token risk & exit report | `/api/free/solana-token-report` |
+| **`GET /api/x402/solana-token-report`** | `$0.015` | Deep Solana token risk & exit report | `/api/x402/solana-token-report` |
 | **`GET\|POST /api/x402/token-rug-gate`** | `$0.010` | Pre-trade `GO/WARN/BLOCK` honeypot & rug gate | `/api/free/token-rug-gate` |
 | **`GET\|POST /api/x402/perp-funding-tick`** | `$0.002` | Live funding rates & squeeze signal (HL/Binance/OKX) | `/api/free/perp-funding-tick` |
-| **`GET\|POST /api/x402/whale-flow-tick`** | `$0.003` | Whale radar & smart-money flow (HL/X1/Arc) | `/api/free/whale-flow-tick` |
+| **`GET\|POST /api/x402/whale-flow-tick`** | `$0.003` | Whale radar & smart-money flow (HL/X1/Arc) | `/api/x402/whale-flow-tick` |
 | **`GET\|POST /api/x402/page-markdown`** | `$0.002` | JS-rendered URL -> clean Markdown | `/api/free/page-markdown` |
 | **`POST /api/x402/chat-completions`** | `$0.001` | OpenAI-compatible 120B LLM chat (CF + Groq failover) | [APEX Arcade](https://apexfaucet.xyz/arcade/) |
 
