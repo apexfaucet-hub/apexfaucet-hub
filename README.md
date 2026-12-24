@@ -1,3 +1,7 @@
+# APEX Faucet
+
+**[APEX Faucet](https://apexfaucet.xyz/)** — free APEX and USDC every 8 hours on X1, Arc and Solana (no signup), plus sub-cent x402 APIs, MCP tools and autonomous apps for AI agents.
+
 ## APEX x402 — Universal 54+-Chain Gas Rescue, Sub-Cent x402 APIs (`$0.001–$0.05`) & Autonomous Apps
 
 [![Listed on PayAPI Market](https://payapi.market/badge/omega-universal-cross-chain-card-to-x402-gateway.svg)](https://payapi.market/api/omega-universal-cross-chain-card-to-x402-gateway)
