@@ -9,6 +9,16 @@
 
 **492 live pay-per-call x402 endpoints · 484 native `@x402/mcp` tools · 54+-chain Teleport & Gas Rescue · 34 B2B micro-ventures** — pay per call from **`$0.001`** in USDC (Base, Solana, Arc), `USD1`/`U` (BNB Chain), or XNT (X1). Start with zero crypto via a **free `$0.05` trial key** (`POST /api/pass/trial`), a **`$0.25` APEX Burn-Pass (`-20%`)** at **[apexfaucet.xyz/pass/#apexBox](https://apexfaucet.xyz/pass/#apexBox)**, or **`$1+` Card Pass** at **[apexfaucet.xyz/pass/](https://apexfaucet.xyz/pass/)**.
 
+## High-Ticket Real-World Verification & EU Compliance APIs (`$0.05–$0.25`)
+
+Zero-subscription, pay-per-call APIs hosted on an EU server in Germany — pay with a **Stripe Card / USDC API Pass** ([apexfaucet.xyz/pass/](https://apexfaucet.xyz/pass/)) or x402 USDC:
+
+- **[EU PAngV & Omnibus 30-Day Price Witness (`$0.15`)](https://apexfaucet.xyz/pangv-witness/)** — Headless Chrome captures JSON-LD/meta/strike-through prices, checks a rolling 90-day ledger for German `§ 11 PAngV` & EU Omnibus Art. 6a compliance, and seals with SHA-256 + Ed25519 signature. MCP: `xyz.apexfaucet/pangv-witness`.
+- **[EU Abmahnung-Shield & Clay.com Lead Signal (`$0.05`)](https://apexfaucet.xyz/abmahnung-shield/)** — Instant Google Fonts, CMP, `§ 5 DDG` Impressum & SPF/DMARC check + ready-to-merge EN/DE outreach hooks. Free live preview on page!
+- **[Dev X-Ray: Inbox Deliverability (`$0.15`) & GDPR Cookie Witness (`$0.12`)](https://apexfaucet.xyz/dev-xray/)** — Live transmitted email DKIM/SPF/DMARC/RFC-8058 forensics + pre-consent headless Chrome cookie/tracker proofs.
+- **[Autonomous Agent Birth Kit (`$0.25`)](https://apexfaucet.xyz/agent-infra/)** — Atomic 30-day `@apexfaucet.xyz` inbox (auto OTP/link extraction) + 30-day HTTPS webhook catcher + `$0.15` API Pass.
+- **Clay.com / n8n / CLI Starter Kit:** [apexfaucet-hub/eu-compliance-clay-kit](https://github.com/apexfaucet-hub/eu-compliance-clay-kit)
+
 ---
 
 ### Rescue Any Stranded Agent Wallet in 1 Line (Zero Keys, Zero Deps)
